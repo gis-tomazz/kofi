@@ -1,0 +1,26 @@
+495  nohup python h5_v_grass2.py &> log.txt &
+  501  ps aux | grep nohup
+  514  nohup python h5_v_grass2.py &> log.txt &
+  562  nohup python klas_na_ttn5_test2.py &> log_klass_na_ttn5.txt &
+  603  nohup python klas_na_ttn5_test2.py &> log_klass_na_ttn5_test2.txt &
+  614  nohup python klas_na_ttn5_test2.py &> log_klass_na_ttn5_test2.txt &
+  617  nohup python klas_na_ttn5_test2.py &> log_klass_na_ttn5_test2.txt &
+  620  nohup python klas_na_ttn5_test2.py &> log_klass_na_ttn5_test2.txt &
+  625  nohup python klas_na_ttn5_test2.py &> log_klass_na_ttn5_test2.txt &
+  653  nohup python  h5_rf_perm.py 
+  655  nohup python h5_rf_perm.py &> log_rf_perm.txt &
+  662  nohup python klas_na_ttn5_test2.py &> log_klass_na_ttn5_test2.txt &
+  666  nohup python klas_na_ttn5_test2.py &> log_klass_na_ttn5_test2.txt &
+  687  ps aux | grep nohup
+  688  ps aux | grep hup
+  699  nohup python klas_na_ttn5_v_grass.py &> log_klas_na_ttn5_v_grass.txt &
+  709  nohup python klas_na_ttn5_v_grass.py &> log_klas_na_ttn5_v_grass.txt &
+  733  nohup python klas_na_ttn5_v_grass.py &> log_klas_na_ttn5_v_grass.txt &
+  738  nohup python klas_na_ttn5_v_grass.py &> log_klas_na_ttn5_v_grass.txt &
+  768  nohup python klas_na_ttn5_v_grass.py &> log_klas_na_ttn5_v_grass.txt &
+  797  nohup python rpatch.py &> log_rpatch.txt &
+  813  nohup python rpatch.py &> log_rpatch.txt &
+  818  nohup python rpatch.py &> log_rpatch.txt &
+  832  nohup python rpatch.py &> log_rpatch1.txt &
+  945  history | grep nhup
+  946  history | grep hup
